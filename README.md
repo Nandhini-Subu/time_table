@@ -343,5 +343,8 @@ td.mentor {
 # OUTPUT
 <img width="1896" height="960" alt="image" src="https://github.com/user-attachments/assets/3a157d08-4006-40c6-a4c0-a2244625a0cb" />
 
+<img width="1472" height="376" alt="image" src="https://github.com/user-attachments/assets/a52a7646-59e7-465a-86c6-864895c85f24" />
+
+
 # RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
